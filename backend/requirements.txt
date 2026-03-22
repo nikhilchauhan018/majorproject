@@ -1,0 +1,7 @@
+flask==2.3.0
+flask-cors==4.0.0
+python-dotenv==1.0.0
+opencv-python==4.7.0.72
+numpy>=1.22.0,<1.24
+scikit-learn==1.2.0
+pillow==9.5.0
